@@ -1,7 +1,7 @@
 terraform {
   backend "azurerm" {
-    resource_group_name  = "my-tfstate-rg"         # Replace with your resource group
-    storage_account_name = "mytfstatestorage"      # Replace with your storage account
+    resource_group_name  = "byc-tfstate-rg"         # Replace with your resource group
+    storage_account_name = "byctfstatestorage"      # Replace with your storage account
     container_name       = "tfstate"               # Replace with your blob container
     key                  = "terraform.tfstate"
   }
